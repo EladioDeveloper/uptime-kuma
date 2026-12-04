@@ -215,7 +215,7 @@
         "stylelint": "^15.11.0",
         "stylelint-config-prettier": "^9.0.5",
         "stylelint-config-standard": "~25.0.0",
-        "terser": "~5.15.1",
+        "terser": "~5.51.4",
         "test": "~3.3.0",
         "testcontainers": "^12.2.1",
         "typescript": "~6.0.3",
